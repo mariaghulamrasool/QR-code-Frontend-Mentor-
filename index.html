@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | QR code component</title>
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    *{
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+      font-family: "Outfit", sans-serif;
+    }
+
+    body{
+      background-color: hsl(212, 45%, 89%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    .container{
+      background-color: hsl(0, 0%, 100%);
+      width: 350px;
+      height: 500px;
+      padding: 20px;
+      border-radius: 20px;
+    }
+
+    .image{
+      display: flex;
+      justify-content: center;
+      height: 60%;
+      
+    }
+
+    .image img {
+      border-radius: 10px;
+      width: 250px;
+      width: 100%;
+      
+    }
+
+    .text{
+      padding: 25px 15px;
+      padding-bottom: 5px;
+      text-align: center;
+    }
+
+    .text h2{
+      color: hsl(218, 44%, 22%);
+      font-weight: 700;
+      padding-bottom: 10px;
+    }
+
+    .text p{
+      color: hsl(216, 15%, 48%);
+      font-size: 15px;
+      font-weight: 400;
+      
+      padding-top: 10px;
+    }
+
+    @media (max-width: 375px) {
+      .container{
+        width: 250px;
+        height: 330px;
+        padding: 10px;
+      }
+
+      .text { 
+        padding: 20px 15px 10px;
+      }
+
+      .text h2{
+        font-size: 17px;
+        padding-bottom: 10px;
+      }
+
+      .text p{
+        font-size: 12px;
+        padding: 0px;
+      }
+
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="item1 image">
+      <img src="./images/image-qr-code.png" alt="Qr code image">
+    </div>
+    <div class="item2 text">
+      <h2>Improve your front-end skills by building projects</h2>
+      <p>Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+    </div>
+  </div>  
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="https://www.linkedin.com/in/mariaghulamrasool/" target="_blank">Maria</a>.
+  </div>
+</body>
+</html>
